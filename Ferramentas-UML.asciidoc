@@ -3,9 +3,12 @@
 
 === StarUML
 
-É uma ferramenta gratuita, que não está na tabela do livro texto, porém recomendada. +
-Pode ser utilizada no Windows, Linux e Mac OS X. +
+Gratuita. Pode ser utilizada no Windows, Linux e Mac OS X. +
 Disponível em http://staruml.io/download.
+
+==== Vídeos
+
+Instalação (no linux): http://youtu.be/ybZdhCWCTs4 
 
 === Dia
 
