@@ -1,0 +1,16 @@
+== Ferramentas UML
+
+
+=== StarUML
+
+É uma ferramenta gratuita, que não está na tabela do livro texto, porém recomendada. +
+Pode ser utilizada no Windows, Linux e Mac OS X. +
+Disponível em http://staruml.io/download.
+
+=== Dia
+
+É uma ferramenta de diagramas genérica (bastante comum no Linux) gratuita, 
+não é específica para
+UML mas pode ser utilizada caso não haja outra ferramenta mais
+especializada. Pode ser utilizada no Windows, Linux e Mac OS X. +
+Disponível em http://dia-installer.de
