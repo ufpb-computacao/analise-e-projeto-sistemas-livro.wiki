@@ -1,0 +1,10 @@
+= Referências e Materiais complementares =
+
+Outros materiais que podem ser consultados:
+
+- A notação UML http://www.dee.ufma.br/pub/UML/UML/UML-Tutorial1.pdf[(PDF)]
+
+- Projeto de Software usando a UML - Prof. Paulo Cézar Stadzisz -> http://www.etelg.com.br/paginaete/downloads/informatica/apostila2uml.pdf[(PDF)]
+
+
+
